@@ -14,9 +14,6 @@
   </a>
 </p>
 <p align="center">
-  <a href="https://colormytree.me/2026/01KC8BHPXVH774RJK543AGPPWE">
-    ✦ Color my tree ✦
-  </a>
-</p>
+  <a 
 <p align="center">
   <a href="https://hits.sh/github.com/Bloodicedtea/hits/"><img alt="Hits" src="https://hits.sh/github.com/Bloodicedtea/hits.svg?style=for-the-badge&label=%F0%9D%93%A2%F0%9D%93%AA%F0%9D%93%B9%F0%9D%93%B9%F0%9D%93%B1%F0%9D%93%B2%F0%9D%93%BB%F0%9D%93%AE%F0%9D%93%BC&extraCount=3&color=731F58&labelColor=731F58"/></a>
