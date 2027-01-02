@@ -1,6 +1,6 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Meie+Script&pause=1000&color=663772&center=true&vCenter=true&width=300&lines=%22I+trust+you+with+my+life%22)](https://git.io/typing-svg)
 <p align="center">
-  <img src="Untitled467_20261223203834.png" width="500">
+  <img src="Untitled467_20270103030311.png" width="500">
 </p>
 
 <p align="center">
